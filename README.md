@@ -25,6 +25,14 @@ Each demo follows the same structure — a **View** (scene wrapper), **Controlle
 
 Consideration has been given to resizing in desktop whereas in mobile fones, the view tries to adjust the app's content to adjust according to app.renderer's size. Main.ts is also resposible to capture orientation change, which basically calls resize handler to adjust the objects accordingly
 
+## Deployment
+
+The app is deployed via GitHub Pages and can be found live at:
+
+**https://muhammadali945.github.io/sg-assignment/**
+
+Deployment is automated — every push to `main` triggers a GitHub Actions workflow that builds and deploys the app.
+
 ## Tech
 
 PixiJS 7.4 · TypeScript · Vite
